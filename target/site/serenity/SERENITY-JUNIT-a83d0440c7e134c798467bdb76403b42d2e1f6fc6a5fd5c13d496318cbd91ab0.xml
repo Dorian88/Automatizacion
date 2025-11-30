@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="0" name="Document protection" skipped="0" tests="2" time="76.38" timestamp="2025-11-25 08:06:54"><testcase name="Successful access to a protected document"/><testcase name="Unauthorized access attempt"/></testsuite>

@@ -1,13 +1,16 @@
 # Authors: Dorian Jaramillo, Camilo Arboleda
-  # Language: en
+# Language: en
 
-Feature: As a system administration, I want all documents and access to be protected.
-  So that confidentiality, integrity and availability are guaranteed
+Feature: Document protection
+  As a system administrator, I want documents to be protected so that confidentiality, integrity, and availability are guaranteed.
 
-Scenario: Successful access to a protected document
-  Given an "AuthorizedUser" is logged into the system
-   And the "AuthorizedUser" is the owner of "ConfidentialDocument.pdf"
-   And the "AuthorizedUser" attempts to access "ConfidentialDocument.pdf"
-  When the system verifies the user's permissions for the documents
-  Then the system confirms that the "AuthorizedUser" has the permissions
-   And the system displays the document "ConfidentialDocument.pdf"
+  Background:
+    Given I am logged
+
+  Scenario: Successful access to a protected document
+    When I open the document
+    Then I can view the document content
+
+  Scenario: Unauthorized access attempt
+    When I open the document
+    Then I see a notification that access is denied

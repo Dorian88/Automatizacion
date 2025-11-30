@@ -1,6 +1,7 @@
 package co.edu.udea.certificacion.moduloGestionDocumentos.stepdefinitions;
 
 import co.edu.udea.certificacion.moduloGestionDocumentos.tasks.LoginIntoTheSystem;
+import co.edu.udea.certificacion.moduloGestionDocumentos.tasks.OpenTheDocument;
 import co.edu.udea.certificacion.moduloGestionDocumentos.userinterfaces.LoginPage;
 import io.cucumber.java.Before;
 import io.cucumber.java.en.Given;
@@ -28,28 +29,23 @@ public class DocumentProtectionStepDefinitions {
         OnStage.theActorCalled("admin");
     }
 
-    @Given("an {string} is logged into the system")
-    public void anIsLoggedIntoTheSystem(String string) {
+    @Given("I am logged")
+    public void iAmLogged() {
         user.attemptsTo(LoginIntoTheSystem.navigator(new LoginPage()));
     }
-    @Given("the {string} is the owner of {string}")
-    public void theIsTheOwnerOf(String string, String string2) {
-        // Todo Task
+
+    @When("I open the document")
+    public void iOpenTheDocument() {
+        OnStage.theActorInTheSpotlight().attemptsTo(OpenTheDocument.now());
     }
-    @Given("the {string} attempts to access {string}")
-    public void theAttemptsToAccess(String string, String string2) {
-        // Todo Task
-    }
-    @When("the system verifies the user's permissions for the documents")
-    public void theSystemVerifiesTheUserSPermissionsForTheDocuments() {
-        // Todo Task
-    }
-    @Then("the system confirms that the {string} has the permissions")
-    public void theSystemConfirmsThatTheHasThePermissions(String string) {
+
+    @Then("I can view the document content")
+    public void iCanViewTheDocumentContent() {
         // Todo Question
     }
-    @Then("the system displays the document {string}")
-    public void theSystemDisplaysTheDocument(String string) {
+
+    @Then("I see a notification that access is denied")
+    public void iSeeNotificationAccessDenied() {
         // Todo Question
     }
 

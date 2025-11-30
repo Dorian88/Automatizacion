@@ -19,7 +19,7 @@
  Join the Serenity Community on Gitter: https://gitter.im/serenity-bdd/serenity-core 
 -------------------------------------------------------------------------------------
 ?[0m
-[Test worker] INFO  - Test Suite Started: As a system administration, I want all documents and access to be protected.
-[Test worker] INFO  - Test Suite Started: As a system administration, I want all documents and access to be protected.
+[Test worker] INFO  - Test Suite Started: Document protection
+[Test worker] INFO  - Test Suite Started: Document protection
 ]]></system-err>
 </testsuite>
